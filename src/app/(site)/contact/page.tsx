@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { ContactSection } from "@/components/ContactSection";
 import { FAQS, FaqSection } from "@/components/FaqSection";
 import { JsonLd } from "@/components/JsonLd";
+import { StoreMap } from "@/components/StoreMap";
 import { faqJsonLd, socialMeta } from "@/lib/seo";
 
 const title = "Contact Us";
@@ -20,6 +21,7 @@ export default function ContactPage() {
     <>
       <JsonLd data={faqJsonLd(FAQS)} />
       <ContactSection firstScreen />
+      <StoreMap />
       <FaqSection />
     </>
   );

@@ -11,13 +11,15 @@ export const SITE_LINKS = {
   whatsappChat: `https://wa.me/${WHATSAPP_NUMBER}`,
   whatsappCatalog: `https://wa.me/c/${WHATSAPP_NUMBER}`,
   flipkartStore: "https://www.flipkart.com/search?q=mohak+the+vibe",
-  meeshoStore: "https://www.meesho.com/MohakTheVibe",
-} as const;
+  meeshoStore: "https://www.meesho.com/MohakTheVibe",} as const;
 
 // Public business contact details shown in the footer and contact section
 export const CONTACT = {
   email: "mohakthevibe@gmail.com",
   location: "Gomti Nagar, Lucknow, Uttar Pradesh, India",
+  // Map on the contact page: the `src` of the iframe from Google Maps > Share > Embed a map
+  mapEmbed:
+    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d222.48626163059532!2d80.99564750619523!3d26.84694291040536!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399be30ef197fd9b%3A0x91845a464e3e63d1!2sMohakTheVibe!5e0!3m2!1sen!2sin!4v1795824477130!5m2!1sen!2sin",
   phoneDisplay: "+91 63884 98674",
   phoneHref: `tel:+${WHATSAPP_NUMBER}`,
   // GST registration number; shown in the footer when filled in (leave "" to hide)
@@ -82,7 +84,7 @@ export const MARKETPLACES = [
 export const BRAND_PROMISES = ["Handpicked", "Anti-tarnish", "Gift-ready", "Pan-India delivery"] as const;
 
 // Short reassurance row at the top of the footer (only list things that are true)
-export const TRUST_POINTS = ["Free shipping", "Easy returns", "Secure checkout on Flipkart & Meesho"] as const;
+export const TRUST_POINTS = ["Free shipping", "Easy returns", "Secure checkout"] as const;
 
 // Delivery and returns as declared to search engines in Product structured data, which enables the
 // "Free delivery" / "Free returns" lines under a search result.
