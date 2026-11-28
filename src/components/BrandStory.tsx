@@ -63,7 +63,7 @@ export function BrandStory() {
 
           <Link
             href={PAGE_LINKS.story}
-            className="inline-block text-eyebrow uppercase border-b border-foreground/30 pb-1 hover:text-brand-gold hover:border-brand-gold transition-colors"
+            className="tap-area inline-block text-eyebrow uppercase border-b border-foreground/30 pb-1 hover:text-brand-gold hover:border-brand-gold transition-colors"
           >
             Read our story
           </Link>

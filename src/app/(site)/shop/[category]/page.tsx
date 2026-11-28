@@ -83,7 +83,10 @@ export default async function CategoryPage({ params }: Params) {
               <span aria-current="page">{category.name}</span>
             </nav>
             <Eyebrow className="mb-4">{category.tagline}</Eyebrow>
-            <h1 className="font-headline text-display-xl">{category.name}</h1>
+            {/* Smaller on phones so a long category name never overflows (same as collection pages) */}
+            <h1 className="font-headline text-display-xl max-sm:text-[2.75rem] break-words hyphens-auto">
+              {category.name}
+            </h1>
             <p className="mt-8 max-w-md text-foreground/70 font-light leading-relaxed">{category.description}</p>
             <p className="mt-6 text-eyebrow uppercase text-foreground/60">
               {items.length} {items.length === 1 ? "piece" : "pieces"}

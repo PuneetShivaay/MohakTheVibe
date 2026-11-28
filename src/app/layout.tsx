@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+import type { Metadata, Viewport } from 'next';
 import localFont from 'next/font/local';
 import './globals.css';
 import { JsonLd } from "@/components/JsonLd";
@@ -32,6 +32,12 @@ const playfair = localFont({
   variable: '--font-headline',
   display: 'swap',
 });
+
+// viewport-fit=cover makes env(safe-area-inset-*) report the iPhone home-indicator height, which the
+// fixed bottom bars (MobileBuyBar, WhatsAppCTA) pad themselves with; without it the inset is 0
+export const viewport: Viewport = {
+  viewportFit: 'cover',
+};
 
 export const metadata: Metadata = {
   // Resolves relative Open Graph image and canonical URLs on sub-pages

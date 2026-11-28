@@ -271,7 +271,7 @@ Most of this slots into existing components (`LayeredImages`, `SectionHeading`, 
 ## Phase 10: Copy and trust tone
 
 `TRUST_POINTS` in `src/lib/site.ts` is written in marketplace language — "Free shipping", "Easy returns",
-"Secure checkout on Flipkart & Meesho". Reframe without claiming anything untrue:
+"Secure checkout". Reframe without claiming anything untrue:
 "Complimentary delivery across India", "Gift-wrapped as standard", "Hand-finished, anti-tarnish".
 
 Also fold in the open question already logged in `docs/premium-plan.md`: the Our Essence copy says "Each pair of

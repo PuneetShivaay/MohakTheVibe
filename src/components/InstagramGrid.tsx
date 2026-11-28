@@ -65,7 +65,7 @@ export async function InstagramGrid() {
                   src={tile.src}
                   alt={tile.alt}
                   loading="lazy"
-                  className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 ease-out-soft group-hover:scale-105"
+                  className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 ease-out-soft can-hover:group-hover:scale-105"
                 />
               ) : (
                 <Image
@@ -73,14 +73,14 @@ export async function InstagramGrid() {
                   alt={tile.alt}
                   fill
                   sizes="(min-width: 768px) 17vw, 33vw"
-                  className="object-cover transition-transform duration-700 ease-out-soft group-hover:scale-105"
+                  className="object-cover transition-transform duration-700 ease-out-soft can-hover:group-hover:scale-105"
                 />
               )}
               {tile.isVideo && (
                 <Play aria-hidden className="absolute top-3 right-3 w-4 h-4 text-white drop-shadow" fill="currentColor" />
               )}
-              <div className="absolute inset-0 flex items-center justify-center bg-black/0 transition-colors group-hover:bg-black/30">
-                <Instagram aria-hidden className="w-5 h-5 text-white opacity-0 transition-opacity group-hover:opacity-100" strokeWidth={1.25} />
+              <div className="absolute inset-0 flex items-center justify-center bg-black/0 transition-colors can-hover:group-hover:bg-black/30">
+                <Instagram aria-hidden className="w-5 h-5 text-white opacity-0 transition-opacity can-hover:group-hover:opacity-100" strokeWidth={1.25} />
               </div>
             </a>
           </li>

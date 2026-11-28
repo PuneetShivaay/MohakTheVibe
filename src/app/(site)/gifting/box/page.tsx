@@ -40,7 +40,7 @@ export default async function GiftBoxPage() {
           </ol>
           <p className="mt-6 text-sm text-foreground/70 font-light">
             No price on the parcel · Gift-wrapped · Pay by UPI.{" "}
-            <Link href={GIFTING_LINK.href} className="underline underline-offset-4 hover:text-brand-gold transition-colors">
+            <Link href={GIFTING_LINK.href} className="tap-area underline underline-offset-4 hover:text-brand-gold transition-colors">
               How gifting works
             </Link>
           </p>

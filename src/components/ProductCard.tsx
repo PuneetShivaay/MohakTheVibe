@@ -73,7 +73,8 @@ export function ProductCard({ product, showCollection = true }: { product: Produ
         <WishlistButton
           id={product.id}
           name={product.name}
-          className="absolute top-2 right-2 h-9 w-9 rounded-full bg-background/85 backdrop-blur-sm text-foreground/70 hover:text-brand-copper shadow-sm"
+          // after: widens the hit area to 44px without making the circle bigger
+          className="absolute top-2 right-2 h-9 w-9 after:absolute after:-inset-1 after:content-[''] rounded-full bg-background/85 backdrop-blur-sm text-foreground/70 hover:text-brand-copper shadow-sm"
         />
       </div>
 

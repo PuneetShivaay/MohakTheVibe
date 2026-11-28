@@ -40,7 +40,7 @@ export async function CategoryTiles() {
                       alt={`${category.name} category`}
                       fill
                       sizes="33vw"
-                      className="object-cover transition-transform duration-700 ease-out-soft group-hover:scale-105"
+                      className="object-cover transition-transform duration-700 ease-out-soft can-hover:group-hover:scale-105"
                     />
                   </div>
                   <h3 className="mt-4 md:mt-5 font-headline text-lg md:text-2xl group-hover:text-brand-gold transition-colors">

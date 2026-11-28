@@ -18,8 +18,9 @@ const MESSAGE_MAX = 200;
 
 const fieldLabel = "block mb-2 text-eyebrow uppercase text-brand-gold";
 const fieldInput = "rounded-none border-border bg-background focus-visible:ring-brand-gold";
+// 44px on phones (thumb-sized), the quieter 36px from md up
 const stepButton =
-  "inline-flex h-9 w-9 items-center justify-center border border-border hover:border-brand-gold hover:text-brand-gold transition-colors disabled:opacity-40 disabled:pointer-events-none";
+  "inline-flex h-11 w-11 md:h-9 md:w-9 items-center justify-center border border-border hover:border-brand-gold hover:text-brand-gold transition-colors disabled:opacity-40 disabled:pointer-events-none";
 
 type Line = { product: Product; qty: number; total: number };
 type Details = { from: string; occasion: string; message: string; deliverBy: string };
@@ -144,7 +145,8 @@ export function GiftBoxView({ products }: { products: Product[] }) {
                     type="button"
                     onClick={() => box.remove(l.product.id)}
                     aria-label={`Remove ${l.product.name} from the gift box`}
-                    className="p-1 text-foreground/50 hover:text-brand-copper transition-colors"
+                    // 44px hit area; the negative margin keeps the icon where it was
+                    className="-m-2.5 p-3.5 text-foreground/50 hover:text-brand-copper transition-colors"
                   >
                     <X aria-hidden className="h-4 w-4" strokeWidth={1.5} />
                   </button>

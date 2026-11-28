@@ -47,7 +47,7 @@ export function SeeAllCategories({
       {SHOP_LINKS.map((link, i) => (
         <React.Fragment key={link.href}>
           {i > 0 && " · "}
-          <Link href={link.href} className="text-foreground hover:text-brand-gold transition-colors">
+          <Link href={link.href} className="tap-area text-foreground hover:text-brand-gold transition-colors">
             {link.label}
           </Link>
         </React.Fragment>

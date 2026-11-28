@@ -8,7 +8,7 @@ export default function SiteLayout({ children }: { children: React.ReactNode }) 
   return (
     <>
       <Navbar journal={hasJournal()} />
-      <main id="main" className="min-h-screen">{children}</main>
+      <main id="main" className="min-h-[100dvh]">{children}</main>
       <Footer />
       <WhatsAppCTA />
     </>

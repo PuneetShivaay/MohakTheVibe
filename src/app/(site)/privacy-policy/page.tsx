@@ -20,7 +20,7 @@ const sections: LegalSection[] = [
     body: (
       <p>
         This website is operated by Mohak – The Vibe, {CONTACT.location}. You can reach us at{" "}
-        <a href={`mailto:${CONTACT.email}`} className="text-brand-gold hover:underline">
+        <a href={`mailto:${CONTACT.email}`} className="text-brand-gold underline underline-offset-4 decoration-brand-gold/40 hover:decoration-brand-gold">
           {CONTACT.email}
         </a>
         .
@@ -67,11 +67,11 @@ const sections: LegalSection[] = [
       <>
         <p>
           Our pages show content from, and link to, services such as{" "}
-          <a href={SITE_LINKS.instagram} target="_blank" rel="noopener noreferrer" className="text-brand-gold hover:underline">
+          <a href={SITE_LINKS.instagram} target="_blank" rel="noopener noreferrer" className="text-brand-gold underline underline-offset-4 decoration-brand-gold/40 hover:decoration-brand-gold">
             Instagram
           </a>
           ,{" "}
-          <a href={SITE_LINKS.youtube} target="_blank" rel="noopener noreferrer" className="text-brand-gold hover:underline">
+          <a href={SITE_LINKS.youtube} target="_blank" rel="noopener noreferrer" className="text-brand-gold underline underline-offset-4 decoration-brand-gold/40 hover:decoration-brand-gold">
             YouTube
           </a>
           , WhatsApp, Flipkart and Meesho. When you open them, their own privacy policies apply.
