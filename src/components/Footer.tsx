@@ -8,7 +8,8 @@ import { nonEmptyCollections } from "@/lib/products";
 import { CONTACT, GIFTING_LINK, LEGAL_LINKS, MARKETPLACES, navLinksRight, SHOP_LINKS, SITE_LINKS, TRUST_POINTS } from "@/lib/site";
 
 const columnTitle = "text-eyebrow uppercase text-brand-gold mb-5";
-const columnLink = "inline-block py-1 text-sm text-foreground/70 hover:text-brand-gold transition-colors";
+// Taller on phones so stacked links are thumb-sized
+const columnLink = "inline-block py-2.5 md:py-1 text-sm text-foreground/70 hover:text-brand-gold transition-colors";
 
 export async function Footer() {
   const year = new Date().getFullYear();
@@ -142,7 +143,7 @@ export async function Footer() {
           href={SITE_LINKS.developer}
           target="_blank"
           rel="noopener noreferrer"
-          className="text-foreground/70 no-underline px-1 hover:text-brand-gold transition-colors"
+          className="tap-area text-foreground/70 no-underline px-1 hover:text-brand-gold transition-colors"
         >
           Otical
         </a>

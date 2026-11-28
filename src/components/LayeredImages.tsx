@@ -25,7 +25,7 @@ export function LayeredImages({
           fill
           priority={priority}
           sizes="(min-width: 768px) 50vw, 100vw"
-          className="object-cover transition-transform duration-1000 group-hover:scale-110"
+          className="object-cover transition-transform duration-1000 can-hover:group-hover:scale-110"
         />
       </div>
       {detail && (

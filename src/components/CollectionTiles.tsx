@@ -58,7 +58,7 @@ export function CollectionTile({
             alt={`${collection.name} ${href ? "category" : "collection"}`}
             fill
             sizes={compact ? "(min-width: 1024px) 25vw, 50vw" : wide ? "100vw" : "(min-width: 768px) 50vw, 100vw"}
-            className="object-cover transition-transform [transition-duration:1200ms] ease-out-soft group-hover:scale-105"
+            className="object-cover transition-transform [transition-duration:1200ms] ease-out-soft can-hover:group-hover:scale-105"
           />
         )}
         <div className="absolute inset-0 bg-gradient-to-t from-black/65 via-black/10 to-transparent" />
@@ -67,11 +67,17 @@ export function CollectionTile({
         <p className={cn("text-eyebrow uppercase text-brand-beige", compact ? "mb-2 hidden sm:block" : "mb-3")}>
           {collection.tagline}
         </p>
-        <h3 className={cn("font-headline flex items-center gap-4", compact ? "text-xl md:text-2xl" : "text-display-sm")}>
-          {collection.name}
+        <h3
+          className={cn(
+            "font-headline flex items-center gap-4 min-w-0 break-words",
+            compact ? "text-xl md:text-2xl" : "text-display-sm"
+          )}
+        >
+          <span className="min-w-0">{collection.name}</span>
+          {/* Hover-only, so it is left out on touch screens, where it only took width from the name */}
           <ArrowRight
             aria-hidden
-            className="w-5 h-5 opacity-0 -translate-x-2 transition-all duration-500 group-hover:opacity-100 group-hover:translate-x-0"
+            className="hidden can-hover:block shrink-0 w-5 h-5 opacity-0 -translate-x-2 transition-all duration-500 group-hover:opacity-100 group-hover:translate-x-0"
             strokeWidth={1}
           />
         </h3>

@@ -15,7 +15,8 @@ export const metadata: Metadata = {
   ...socialMeta({ title, description, path: "/shipping-and-returns" }),
 };
 
-const link = "text-brand-gold hover:underline";
+// Always underlined: on touch screens there is no hover to tell links from text
+const link = "text-brand-gold underline underline-offset-4 decoration-brand-gold/40 hover:decoration-brand-gold";
 const marketplaceNames = MARKETPLACES.map((m) => m.label).join(" and ");
 
 // Draft text: only repeats what the FAQ and Terms already say. Returns for gift orders beyond damage in

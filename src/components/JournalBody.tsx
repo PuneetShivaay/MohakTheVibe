@@ -13,7 +13,7 @@ const components = {
   ),
   h3: (props: React.ComponentProps<"h3">) => <h3 className="mt-10 mb-4 font-headline text-xl md:text-2xl" {...props} />,
   p: (props: React.ComponentProps<"p">) => (
-    <p className="my-5 text-foreground/75 font-light leading-[1.85] text-base md:text-lg" {...props} />
+    <p className="my-5 break-words text-foreground/75 font-light leading-[1.85] text-base md:text-lg" {...props} />
   ),
   ul: (props: React.ComponentProps<"ul">) => (
     <ul className="my-6 ml-5 list-disc space-y-2 text-foreground/75 font-light leading-relaxed marker:text-brand-gold" {...props} />

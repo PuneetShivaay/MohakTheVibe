@@ -115,7 +115,7 @@ const sections: LegalSection[] = [
     body: (
       <p>
         Questions about these terms? Email{" "}
-        <a href={`mailto:${CONTACT.email}`} className="text-brand-gold hover:underline">
+        <a href={`mailto:${CONTACT.email}`} className="text-brand-gold underline underline-offset-4 decoration-brand-gold/40 hover:decoration-brand-gold">
           {CONTACT.email}
         </a>{" "}
         or message us on WhatsApp.

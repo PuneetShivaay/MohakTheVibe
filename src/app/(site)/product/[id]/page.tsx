@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { Star } from "lucide-react";
 import { cloudinaryUrl, getProducts } from "@/lib/catalog";
 import {
+  type Category,
   getCategory,
   getCollection,
   getProduct,
@@ -25,6 +26,24 @@ import { GiftButton } from "@/components/GiftButton";
 import { WishlistButton } from "@/components/WishlistButton";
 
 type Params = { params: Promise<{ id: string }> };
+
+function Breadcrumb({ category, className }: { category?: Category; className?: string }) {
+  return (
+    <nav aria-label="Breadcrumb" className={cn("text-eyebrow uppercase text-foreground/60", className)}>
+      <Link href="/" className="tap-area hover:text-brand-gold transition-colors">
+        Home
+      </Link>
+      {category && (
+        <>
+          <span className="mx-3 text-brand-gold">/</span>
+          <Link href={`/shop/${category.slug}`} className="tap-area hover:text-brand-gold transition-colors">
+            {category.name}
+          </Link>
+        </>
+      )}
+    </nav>
+  );
+}
 
 // Static export: one HTML page per active product in the sheet, unknown ids 404
 export const dynamicParams = false;
@@ -73,25 +92,16 @@ export default async function ProductPage({ params }: Params) {
 
       {/* Gallery beside the details; details stay in view while the photos scroll on desktop */}
       <section className="pt-28 md:pt-36 pb-section px-6 md:px-12">
+        {/* Phones stack the gallery first, so the breadcrumb moves above it; desktop keeps it in the details column.
+            Only one copy is ever displayed, so screen readers meet a single breadcrumb. */}
+        <Breadcrumb category={category} className="md:hidden max-w-site mx-auto mb-6" />
         <div className="max-w-site mx-auto grid md:grid-cols-2 gap-10 md:gap-16 lg:gap-20 items-start">
           <FadeIn>
             <ProductGallery images={productImages(product)} alt={product.name} />
           </FadeIn>
 
           <FadeIn delay={150} className="md:sticky md:top-28">
-            <nav aria-label="Breadcrumb" className="mb-8 text-eyebrow uppercase text-foreground/60">
-              <Link href="/" className="tap-area hover:text-brand-gold transition-colors">
-                Home
-              </Link>
-              {category && (
-                <>
-                  <span className="mx-3 text-brand-gold">/</span>
-                  <Link href={`/shop/${category.slug}`} className="tap-area hover:text-brand-gold transition-colors">
-                    {category.name}
-                  </Link>
-                </>
-              )}
-            </nav>
+            <Breadcrumb category={category} className="hidden md:block mb-8" />
 
             {collection && (
               <Link

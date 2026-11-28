@@ -75,7 +75,7 @@ export function Navbar({ journal = false }: { journal?: boolean }) {
           <div className="flex items-center gap-8">
             <button
               type="button"
-              className="xl:hidden -ml-2 p-2 hover:text-brand-gold transition-colors"
+              className="xl:hidden -ml-3 p-3 hover:text-brand-gold transition-colors"
               aria-label={mobileMenuOpen ? "Close menu" : "Open menu"}
               aria-expanded={mobileMenuOpen}
               aria-controls="mobile-menu"
@@ -178,7 +178,7 @@ export function Navbar({ journal = false }: { journal?: boolean }) {
               <p className="text-eyebrow uppercase text-brand-gold mb-4">Also available on</p>
               <div className="flex gap-6 text-sm">
                 {MARKETPLACES.map((m) => (
-                  <a key={m.label} href={m.href} target="_blank" rel="noopener noreferrer" className="border-b border-foreground/30 pb-0.5 hover:text-brand-gold hover:border-brand-gold transition-colors">
+                  <a key={m.label} href={m.href} target="_blank" rel="noopener noreferrer" className="tap-area border-b border-foreground/30 pb-0.5 hover:text-brand-gold hover:border-brand-gold transition-colors">
                     {m.label}
                   </a>
                 ))}
@@ -187,13 +187,13 @@ export function Navbar({ journal = false }: { journal?: boolean }) {
             <div>
               <p className="text-eyebrow uppercase text-brand-gold mb-4">Connect</p>
               <div className="flex gap-6 text-sm">
-                <a href={SITE_LINKS.instagram} target="_blank" rel="noopener noreferrer" className="border-b border-foreground/30 pb-0.5 hover:text-brand-gold hover:border-brand-gold transition-colors">
+                <a href={SITE_LINKS.instagram} target="_blank" rel="noopener noreferrer" className="tap-area border-b border-foreground/30 pb-0.5 hover:text-brand-gold hover:border-brand-gold transition-colors">
                   Instagram
                 </a>
-                <a href={SITE_LINKS.youtube} target="_blank" rel="noopener noreferrer" className="border-b border-foreground/30 pb-0.5 hover:text-brand-gold hover:border-brand-gold transition-colors">
+                <a href={SITE_LINKS.youtube} target="_blank" rel="noopener noreferrer" className="tap-area border-b border-foreground/30 pb-0.5 hover:text-brand-gold hover:border-brand-gold transition-colors">
                   YouTube
                 </a>
-                <a href={SITE_LINKS.whatsappChat} target="_blank" rel="noopener noreferrer" className="border-b border-foreground/30 pb-0.5 hover:text-brand-gold hover:border-brand-gold transition-colors">
+                <a href={SITE_LINKS.whatsappChat} target="_blank" rel="noopener noreferrer" className="tap-area border-b border-foreground/30 pb-0.5 hover:text-brand-gold hover:border-brand-gold transition-colors">
                   WhatsApp
                 </a>
               </div>

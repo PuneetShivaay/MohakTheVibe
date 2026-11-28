@@ -106,9 +106,12 @@
    WhatsApp button, which would sit on top of it */
 @media (max-width: 767px) {
   html[data-buy-bar] body {
-    padding-bottom: 5rem;
+    padding-bottom: calc(5rem + env(safe-area-inset-bottom));
   }
   html[data-buy-bar] .whatsapp-cta {
     display: none;
+  }
+  html[data-buy-bar] .toast-viewport {
+    bottom: calc(4.5rem + env(safe-area-inset-bottom));
   }
 }

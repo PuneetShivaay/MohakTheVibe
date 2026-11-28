@@ -26,7 +26,7 @@ export function GiftBand() {
         <p className="mt-6">
           <Link
             href={PAGE_LINKS.contact}
-            className="text-eyebrow uppercase text-brand-ivory/60 border-b border-brand-ivory/30 pb-1 hover:text-brand-gold hover:border-brand-gold transition-colors"
+            className="tap-area text-eyebrow uppercase text-brand-ivory/60 border-b border-brand-ivory/30 pb-1 hover:text-brand-gold hover:border-brand-gold transition-colors"
           >
             Contact &amp; FAQs
           </Link>

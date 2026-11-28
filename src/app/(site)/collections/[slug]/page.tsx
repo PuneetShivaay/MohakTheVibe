@@ -75,7 +75,10 @@ export default async function CollectionPage({ params }: Params) {
               <span aria-current="page">{collection.name}</span>
             </nav>
             <Eyebrow className="mb-4">{collection.tagline}</Eyebrow>
-            <h1 className="font-headline text-display-xl">{collection.name}</h1>
+            {/* Smaller on phones: a long single word such as "Contemporary" is wider than the screen at 56px */}
+            <h1 className="font-headline text-display-xl max-sm:text-[2.75rem] break-words hyphens-auto">
+              {collection.name}
+            </h1>
             <p className="mt-8 max-w-md text-foreground/70 font-light leading-relaxed">{collection.description}</p>
             <p className="mt-6 text-eyebrow uppercase text-foreground/60">
               {items.length} {items.length === 1 ? "piece" : "pieces"}
