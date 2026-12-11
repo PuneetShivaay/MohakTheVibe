@@ -186,7 +186,9 @@ function fallback(): Product[] {
 // --- Public API ---------------------------------------------------------------------------------
 
 async function loadProducts(): Promise<Product[]> {
-  const url = process.env.CATALOG_SHEET_CSV_URL;
+  // const url = process.env.CATALOG_SHEET_CSV_URL;
+  const url = "https://docs.google.com/spreadsheets/d/e/2PACX-1vSRG9hD02yFLOypYc9qeki_r-io5zLRKiN5WFx9R4uwo6SNwHRSSvBESCiFDDiZrevnXsZTl9xHWrFc/pub?gid=0&single=true&output=csv"
+
   if (!url) return fallback();
 
   try {
