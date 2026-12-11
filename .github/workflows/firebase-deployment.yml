@@ -1,0 +1,29 @@
+name: Deploy to Firebase
+
+# Vercel deploys itself on push; this job does the same for Firebase Hosting.
+# Needs the FIREBASE_SERVICE_ACCOUNT repo secret (service account JSON).
+on:
+  push:
+    branches: [main]
+  schedule:
+    # pick up Google Sheet catalog changes
+    - cron: "30 */3 * * *"
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          repoToken: ${{ secrets.GITHUB_TOKEN }}
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          channelId: live
+          projectId: mohak-the-vibe
